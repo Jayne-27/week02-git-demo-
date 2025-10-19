@@ -7,5 +7,5 @@ public class Main {
 
     public static String a() {return "marhaban";}
 
-    public static String b() {return "nalam";}
+    public static String b() {return "world";}
         }
