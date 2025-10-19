@@ -5,7 +5,7 @@ public class Main {
         System.out.println(a() + " " + b());
     }
 
-    public static String a() {return "marhaban";}
+    public static String a() {return "hello";}
 
     public static String b() {return "nalam";}
         }
